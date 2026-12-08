@@ -1,0 +1,6 @@
+{
+  "name": "Binary Tree Reconstruction & Traversal Simulator",
+  "description": "Interactive step-by-step simulator for reconstructing a binary tree from inorder and preorder sequences, followed by postorder and level-order traversals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
